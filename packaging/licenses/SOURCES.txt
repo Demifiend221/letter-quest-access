@@ -1,0 +1,12 @@
+Third-party software included with this mod. All of it is unmodified.
+
+BepInEx 5.4.23.6 - MIT - https://github.com/BepInEx/BepInEx/tree/v5.4.23.6
+UnityDoorstop 4.6.0 (winhttp.dll) - LGPL 2.1 - https://github.com/NeighTools/UnityDoorstop/tree/1c3ece1f1e6c20f4aa74d5402baabf8a0098d282
+  Its source code is also attached to each release of this mod, as UnityDoorstop-4.6.0-source.zip. You may replace winhttp.dll with your own build.
+BepInEx.Harmony and HarmonyXInterop - MIT - https://github.com/BepInEx/BepInEx.Harmony
+HarmonyX 2.9.0 - MIT - https://github.com/BepInEx/HarmonyX
+  Based on Harmony - MIT - https://github.com/pardeike/Harmony
+MonoMod - MIT - https://github.com/MonoMod/MonoMod
+Mono.Cecil 0.10.4 - MIT - https://github.com/jbevain/cecil
+Prism 0.18.4 (prism.dll) - MPL 2.0 - https://github.com/ethindp/prism
+  Prism's own third-party notices are in prism/NOTICE; the licence texts it refers to are in the folders beside this file.
